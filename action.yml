@@ -15,3 +15,4 @@ runs:
       shell: pwsh
       run: |
         iex "& { $(Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/user-with-username/crow/dev/install.ps1') }"
+        echo "$env:USERPROFILE\.crow\bin" >> $env:GITHUB_PATH
